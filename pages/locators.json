@@ -1,0 +1,16 @@
+{
+    "login": {
+        "emailInput": "input[data-qa='login-email']",
+        "passwordInput": "input[data-qa='login-password']",
+        "loginButton": "button[data-qa='login-button']",
+        "loggedInLabel": "//a[contains(text(), 'Logged in as')]"
+    },
+    "home": {
+        "signupLogin": "a[href='/login']",
+        "searchInput": "#search_product",
+        "searchButton": "button[type='submit']"
+    },
+    "cart": {
+        "cartButton": "a[href='/view_cart']"
+    }
+}

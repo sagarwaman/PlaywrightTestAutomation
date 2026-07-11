@@ -1,0 +1,21 @@
+{
+    "name": "playwright-tdd-pom-framework",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+        "test": "npx playwright test",
+        "test:headed": "npx playwright test --headed",
+        "test:debug": "npx playwright test --debug",
+        "test:allure": "npx playwright test && npx allure generate allure-results -o allure-report --clean",
+        "allure:serve": "npx allure serve allure-results"
+    },
+    "devDependencies": {
+        "@playwright/test": "^1.40.0",
+        "typescript": "^5.0.0",
+        "ts-node": "^10.0.0",
+        "eslint": "^8.0.0",
+        "prettier": "^2.0.0",
+        "allure-playwright": "^2.0.0",
+        "allure-commandline": "^2.13.9"
+    }
+}

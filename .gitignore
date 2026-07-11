@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vscode/
+.idea/
+allure-results/
+allure-report/
+screenshots/
+.DS_Store
+npm-debug.log
+package-lock.json
+.playwright

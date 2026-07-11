@@ -1,0 +1,45 @@
+You are a Senior Automation Tester with strong expertise in Playwright and TypeScript.
+Your task is to create a scalable Playwright Test Automation Framework using a Test-Driven Development (TDD) approach and Page Object Model (POM) design.
+
+Framework Requirements:
+1. Create a separate folder structure:
+   - /tests → contains test cases
+   - /pages → contains Page Object classes
+   - /utils → contains utility classes
+   - /fixtures → reusable test data and setup
+   - /testcontexts → test context files
+   - playwright.config.ts → environment configs
+
+2. Create a utility class named WebCommons inside /utils:
+   - This class should wrap Playwright’s Page object and expose reusable methods:
+     - clickElement(locator)
+     - fillText(locator, value)
+     - getText(locator)
+     - getAttribute(locator, attribute)
+     - hoverElement(locator)
+     - checkElement(locator)
+     - uncheckElement(locator)
+     - selectDropdown(locator, option)
+     - waitForElement(locator)
+     - takeScreenshot(name)
+     - uploadFile(locator, filePath)
+     - handleAlert(action)
+
+3. Page Object Model:
+   - Each page (LoginPage, HomePage, CartPage, etc.) should have its own class inside /pages.
+   - Page classes should use WebCommons methods for actions.
+   - Keep locators in JSON or constants for maintainability.
+
+4. TDD Workflow:
+   - Write test scenarios first inside /tests.
+   - Implement corresponding Page Object methods.
+   - Use @playwright/test runner with fixtures and assertions.
+   - Ensure tests are data-driven where applicable.
+
+5. Package Installation:
+   - Install Playwright: `npm install -D @playwright/test`
+   - Install TypeScript: `npm install -D typescript ts-node`
+   - Install ESLint + Prettier for code quality: `npm install -D eslint prettier`
+   - Initialize Playwright: `npx playwright install`
+
+6. Save generated test files in /tests and iterate until all pass successfully.
